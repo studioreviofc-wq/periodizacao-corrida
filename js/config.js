@@ -19,8 +19,7 @@ window.LP_CONFIG = {
   },
 
   // Link do checkout. Vazio = os botões levam para a seção #oferta.
-  // PENDENTE: colar aqui o link real de pagamento.
-  checkoutUrl: '',
+  checkoutUrl: 'https://pay.hubla.com.br/5iVI57fW0qMZEzWlueQk',
 
   // Links do rodapé. Vazio = aparecem como texto, sem link.
   // PENDENTE: URLs da política de privacidade e dos termos de uso.

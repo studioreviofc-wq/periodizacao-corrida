@@ -1,3 +1,5 @@
 COPY.md
 screenshots/
 .claude/
+*.zip
+elementor/teste.html

@@ -1770,20 +1770,20 @@ body{font-size:17px}
   .hero{background:
       linear-gradient(90deg,var(--bg) 0%,rgba(12,17,24,.55) 30%,rgba(12,17,24,0) 52%),
       linear-gradient(0deg,var(--bg) 0%,rgba(12,17,24,0) 22%),
-      url("../img/fundo_desktop__1x.webp") right center/cover no-repeat,
+      url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_desktop__1x.webp") right center/cover no-repeat,
       var(--bg)}
   .hero__media{visibility:hidden}
 }
 /* celular: mesma foto dentro do quadro, enquadrada no Bruno */
 @media (max-width:899px){
-  .hero__photo{background:url("../img/fundo_desktop__1x.webp") 68% 30%/cover no-repeat}
+  .hero__photo{background:url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_desktop__1x.webp") 68% 30%/cover no-repeat}
   .hero__arc{display:none}
 }
 @media (min-width:900px){
   .hero{background:
       linear-gradient(90deg,var(--bg) 0%,rgba(12,17,24,.55) 30%,rgba(12,17,24,0) 52%),
       linear-gradient(0deg,var(--bg) 0%,rgba(12,17,24,0) 22%),
-      url("../img/fundo_desktop__1x.webp") right -110px bottom/auto 100% no-repeat,
+      url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_desktop__1x.webp") right -110px bottom/auto 100% no-repeat,
       var(--bg)}
 }
 
@@ -1888,7 +1888,7 @@ body{font-size:17px}
 @media (max-width:899px){
   .hero{background:
       linear-gradient(90deg,rgba(12,17,24,.55) 0%,rgba(12,17,24,0) 60%),
-      url("../img/fundo_mobile_1x.webp") center top/100% auto no-repeat,
+      url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_mobile_1x-scaled.webp") center top/100% auto no-repeat,
       var(--bg);
     padding-top:calc(26.2vw - 20px)}
   .hero__media{display:none}
@@ -1915,7 +1915,7 @@ body{font-size:17px}
   .hero{background:
       linear-gradient(0deg,var(--bg) 38%,rgba(12,17,24,.82) 56%,rgba(12,17,24,.35) 70%,rgba(12,17,24,0) 80%),
       linear-gradient(90deg,rgba(12,17,24,.55) 0%,rgba(12,17,24,0) 60%),
-      url("../img/fundo_mobile_1x.webp") center top/100% auto no-repeat,
+      url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_mobile_1x-scaled.webp") center top/100% auto no-repeat,
       var(--bg)}
 }
 /* linha entre logo e H1 com a largura do logo, alinhada à esquerda */
@@ -1970,7 +1970,7 @@ body{font-size:17px}
       linear-gradient(90deg,var(--bg) 0%,rgba(12,17,24,.55) 30%,rgba(12,17,24,0) 52%),
       linear-gradient(0deg,var(--bg) 0%,rgba(12,17,24,0) 22%),
       linear-gradient(90deg,rgba(12,17,24,0) calc(var(--hx) + var(--hw) - 260px),var(--bg) calc(var(--hx) + var(--hw) - 2px)),
-      url("../img/fundo_desktop__1x.webp") var(--hx) bottom/auto 100% no-repeat,
+      url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_desktop__1x.webp") var(--hx) bottom/auto 100% no-repeat,
       var(--bg)}
 }
 
@@ -2011,21 +2011,21 @@ body{font-size:17px}
       linear-gradient(0deg,var(--bg) 0%,rgba(12,17,24,0) 22%),
       linear-gradient(90deg,var(--bg) var(--hx),rgba(12,17,24,0) calc(var(--hx) + 220px)),
       linear-gradient(90deg,rgba(12,17,24,0) calc(var(--hx) + var(--hw) - 260px),var(--bg) calc(var(--hx) + var(--hw) - 2px)),
-      url("../img/fundo_desktop__1x.webp") var(--hx) bottom/auto 100% no-repeat,
+      url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_desktop__1x.webp") var(--hx) bottom/auto 100% no-repeat,
       var(--bg)}
 }
 @media (max-width:899px){
   .hero{background:
       linear-gradient(0deg,var(--bg) 38%,rgba(12,17,24,.82) 56%,rgba(12,17,24,.35) 70%,rgba(12,17,24,0) 80%),
       linear-gradient(90deg,rgba(12,17,24,.55) 0%,rgba(12,17,24,0) 60%),
-      url("../img/fundo_mobile_1x.webp") center top/100% auto no-repeat,
+      url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_mobile_1x-scaled.webp") center top/100% auto no-repeat,
       var(--bg)}
 }
 @media (min-width:600px) and (max-width:899px){
   .hero{background:
       linear-gradient(0deg,var(--bg) 30%,rgba(12,17,24,.8) 48%,rgba(12,17,24,.3) 62%,rgba(12,17,24,0) 72%),
       linear-gradient(90deg,rgba(12,17,24,.6) 0%,rgba(12,17,24,0) 55%),
-      url("../img/fundo_tablet_1x.webp") center top/100% auto no-repeat,
+      url("https://davitrompieri.com/wp-content/uploads/2026/12/fundo_tablet_1x.webp") center top/100% auto no-repeat,
       var(--bg);
     padding-top:calc(21.8vw - 20px)}
 }
@@ -2344,3 +2344,13 @@ body{font-size:17px}
 .sch__desc{max-width:36ch}
 .sch__card .deliv.deliv--box{width:fit-content;max-width:100%;padding-right:22px}
 .sch__card .deliv--box .deliv__t{max-width:30ch}
+
+/* ===== Card de suporte (FAQ) ===== */
+.sup{margin-top:28px;display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:24px 26px;background:#fff;border:1px solid var(--rule-ink);border-radius:16px;box-shadow:0 14px 34px -24px rgba(12,17,24,.35);max-width:420px}
+.sup__t{margin:0;font-size:19px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.sup__s{margin:6px 0 0;font-size:15px;color:var(--ink-2)}
+.sup__btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:12px;background:#22A559;color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 10px 24px -12px rgba(34,165,89,.7);transition:background .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}
+.sup__btn .lc{width:19px;height:19px}
+.sup__btn:hover,.sup__btn:focus-visible{background:#1C9150;transform:translateY(-2px);box-shadow:0 14px 28px -12px rgba(34,165,89,.8)}
+@media (max-width:599px){.sup{max-width:none;padding:22px 20px}.sup__btn{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.sup__btn{transition:none}.sup__btn:hover{transform:none}}

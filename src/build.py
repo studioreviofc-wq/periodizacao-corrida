@@ -18,17 +18,16 @@ I = {
     'CALC': S + '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>',
     'FOOT': S + '<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/></svg>',
     'ROT': S + '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>',
+    'MSG': S + '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>',
     'DOT': '<svg class="lc lc-dot" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>',
 }
 
 PENDENTE = None  # resposta não extraída do artifact
 FAQ = [
-    ('Vai ter gravação?', 'Não. A imersão acontece só ao vivo, no sábado, 30/01, das 9h às 12h.'),
-    ('Preciso já atender corredores?', PENDENTE),
-    ('Onde acontece?', PENDENTE),
-    ('Como recebo o acesso?', PENDENTE),
-    ('O preço muda?', PENDENTE),
-    ('E se eu tiver um problema com a compra?', PENDENTE),
+    ('Quando vai acontecer?', 'No sábado, 30/01, das 9h às 12h, ao vivo e online.'),
+    ('A imersão vai ficar gravada?', 'Não. É um encontro 100% ao vivo. A sua presença é essencial para você calcular junto comigo e tirar as suas dúvidas.'),
+    ('Preciso já atender corredores?', 'Não. A imersão parte da primeira consulta e serve para quem quer começar a atender esse público.'),
+    ('Como recebo o acesso?', 'Assim que garante o ingresso, você recebe a confirmação por e-mail e no WhatsApp, com o acesso ao grupo oficial da imersão. É por lá que chegam os avisos e, no dia, o link da transmissão ao vivo.'),
 ]
 
 def faq_html():
