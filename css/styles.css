@@ -2338,3 +2338,9 @@ body{font-size:17px}
 @media (max-width:599px){
   .hero__logo,.hero__logo + .hero__title::before{width:min(210px,calc(60vw - 20px))}
 }
+
+/* conteúdo: cards e linhas de texto mais estreitos (títulos mantidos) */
+.sch{max-width:640px}
+.sch__desc{max-width:36ch}
+.sch__card .deliv.deliv--box{width:fit-content;max-width:100%;padding-right:22px}
+.sch__card .deliv--box .deliv__t{max-width:30ch}
